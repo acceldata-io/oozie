@@ -114,10 +114,10 @@
          <spark.version>3.5.5.${odp.release.version}</spark.version>
          <spark.streaming.kafka.version>${spark.version}</spark.streaming.kafka.version>
          <spark.bagel.version>${spark.version}</spark.bagel.version>
-         <spark.guava.version>33.4.0-jre</spark.guava.version>
+         <spark.guava.version>33.7.2-jre</spark.guava.version>
          <spark.scala.binary.version>2.12</spark.scala.binary.version>
          <spark3.version>3.5.5.${odp.release.version}</spark3.version>
-         <spark3.guava.version>33.4.0-jre</spark3.guava.version>
+         <spark3.guava.version>33.7.2-jre</spark3.guava.version>
          <spark3.scala.binary.version>2.12</spark3.scala.binary.version>
          <spark3.jackson.version>2.21.8</spark3.jackson.version>
          <spark3.jackson.annotations.version>2.21</spark3.jackson.annotations.version>
@@ -156,7 +156,7 @@
          <spotbugs-maven-plugin.version>3.1.11</spotbugs-maven-plugin.version>
          <spotbugs.version>3.1.11</spotbugs.version>
          <powermock.version>2.0.2</powermock.version>
-         <guava.version>33.4.0-jre</guava.version>
+         <guava.version>33.7.2-jre</guava.version>
          <postgresql.version>42.6.2</postgresql.version>
     </properties>
 
@@ -2557,7 +2557,7 @@
                 <spark.streaming.kafka.version>3.5.5.${odp.release.version}</spark.streaming.kafka.version>
                 <spark.bagel.version>3.5.5.${odp.release.version}</spark.bagel.version>
                 <spark3.version>3.5.5.${odp.release.version}</spark3.version>
-                <spark3.guava.version>33.4.0-jre</spark3.guava.version>
+                <spark3.guava.version>33.7.2-jre</spark3.guava.version>
                 <spark3.scala.binary.version>2.12</spark3.scala.binary.version>
                 <spark3.jackson.version>2.21.8</spark3.jackson.version>
                 <spark3.jackson.annotations.version>2.21</spark3.jackson.annotations.version>
