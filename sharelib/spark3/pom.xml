@@ -116,7 +116,8 @@
             <scope>compile</scope>
         </dependency>
 
-        <!-- Jackson versions must align with jackson-module-scala bundled in Spark3 -->
+        <!-- Oozie pins Spark3 sharelib Jackson. core/databind/module-scala are 2.21.8.
+             jackson-annotations stays on 2.21; 2.21.8 is not published. -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
@@ -134,7 +135,7 @@
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-annotations</artifactId>
-            <version>${spark3.jackson.version}</version>
+            <version>${spark3.jackson.annotations.version}</version>
             <scope>compile</scope>
         </dependency>
 
